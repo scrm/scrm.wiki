@@ -1,3 +1,5 @@
+<script type="text/javascript" src="http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=default"></script>
+
 # Command Line Parameters
 
 ## General Syntax
@@ -14,15 +16,15 @@ where `n_samp` is the total number of samples taken (in all populations and at a
 * __-l \<ewl\>__: Set the length of the exact window to ewl
 
 ### Population structure & migration
-* __-I__, __-eI__
-* __-M__, __-eM__
-* __-m__, __-em__
+* __-I__ \<pop_number\> \<s1\> ... \<sn\> [\<M\>]:
+* __-M__
+* __-m__
 
 ### Population size changes
-* __-N__, __-eN__
-* __-n__, __-en__
-* __-g__, __-eg__
-* __-G__, __-eG__
+* __-N__
+* __-n__
+* __-G__
+* __-g__
 
 ### Summary Statistics
 * __-t__
@@ -32,4 +34,16 @@ where `n_samp` is the total number of samples taken (in all populations and at a
 
 ### Other
 * __-seed__ \<SEED\>: Use a specific seed for the simulation. Integer Number
-between $1$ and $2^32$.
+between 1 and 2^32. The used seed is displayed in the second line of the simulation output.
+
+## Time specific parameters
+### Population structure & migration
+* __-eI__ \<time\> \<s1\> ... \<sn\>
+* __-eM__
+* __-em__
+
+### Population size changes
+* __-eN__
+* __-en__
+* __-eg__
+* __-eG__
