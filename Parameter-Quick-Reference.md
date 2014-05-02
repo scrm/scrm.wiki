@@ -3,7 +3,7 @@
 # Command Line Parameters
 
 ## General Syntax
-scrm's general syntax is similar to the one Hudson's famous `ms`:
+scrm's syntax is similar to the one introduced by Hudson's famous `ms`:
 
     scrm <n_samp> <rep> [...]
 
