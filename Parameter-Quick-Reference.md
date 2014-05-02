@@ -1,46 +1,44 @@
-# Command Line Parameters
-
-## General Syntax
+# General Syntax
 scrm's syntax is similar to the one introduced by Hudson's famous `ms`:
 
     scrm <n_samp> <rep> [...]
 
 where `n_samp` is the total number of samples taken (in all populations and at all times). `rep` is the number of independent loci/chromosomes to generate.
 
-## Parameters
+# Parameters
 
-### Recombination
-* __-r \<R\> \<L\>__: Set reombination rate to R and the length of all loci to L basepairs.
-* __-l \<ewl\>__: Set the length of the exact window to ewl
+## Recombination
+* __-r `R` `L`__: Set recombination rate to R and the length of all loci to L base pairs.
+* __-l `l`__: Use a sliding window of `l` base pairs within which the exact ARG is simulated. Some linkage to positions outside of this window is ignored.
 
-### Population structure & migration
-* __-I__ \<pop_number\> \<s1\> ... \<sn\> [\<M\>]:
+## Population structure & migration
+* __-I__ `pop_number` `s1` ... `sn` [ `M` ]:
 * __-M__
 * __-m__
 
-### Population size changes
+## Population size changes
 * __-N__
 * __-n__
 * __-G__
 * __-g__
 
-### Summary Statistics
+## Summary Statistics
 * __-t__
 * __-T__
 * __-L__
 * __-oJSFS__
 
-### Other
+## Other
 * __-seed__ \<SEED\>: Use a specific seed for the simulation. Integer Number
 between 1 and 2^32. The used seed is displayed in the second line of the simulation output.
 
-## Time specific parameters
-### Population structure & migration
+# Time specific parameters
+## Population structure & migration
 * __-eI__ \<time\> \<s1\> ... \<sn\>
 * __-eM__
 * __-em__
 
-### Population size changes
+## Population size changes
 * __-eN__
 * __-en__
 * __-eg__
