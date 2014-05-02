@@ -29,3 +29,7 @@ where `n_samp` is the total number of samples taken (in all populations and at a
 * __-T__
 * __-L__
 * __-oJSFS__
+
+### Other
+* __-seed__ \<SEED\>: Use a specific seed for the simulation. Integer Number
+between $1$ and $2^32$.
