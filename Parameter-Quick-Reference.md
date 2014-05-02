@@ -14,7 +14,18 @@ where `n_samp` is the total number of samples taken (in all populations and at a
 * __-l \<ewl\>__: Set the length of the exact window to ewl
 
 ### Population structure & migration
+* __-I__, __-eI__
+* __-M__, __-eM__
+* __-m__, __-em__
 
 ### Population size changes
+* __-N__, __-eN__
+* __-n__, __-en__
+* __-g__, __-eg__
+* __-G__, __-eG__
 
 ### Summary Statistics
+* __-t__
+* __-T__
+* __-L__
+* __-oJSFS__
