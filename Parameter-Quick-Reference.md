@@ -13,15 +13,14 @@ where `n_samp` is the total number of samples taken (in all populations and at a
 
 ## Population structure & migration
 In all commands, migrations rates _M = 4*N0*m_, where _m_ is the fraction of a population that is replaced with migrants from other populations each generation (looking forwards in time).
-* `-I__ <npop> <s1> ... <sn> [<M>]`: Use an island model with _npop_ populations, where _s1_ to _sn_ individuals are sampled from population 1 to n, respectively. Optionally assume a symmetric migration rate of _M_.
+* `-I <npop> <s1> ... <sn> [<M>]`: Use an island model with _npop_ populations, where _s1_ to _sn_ individuals are sampled from population 1 to n, respectively. Optionally assume a symmetric migration rate of _M_.
 * `-M <M>`: Assume a symmetric migration rate of _M/(npop-1)_. 
 * `-m i j <M>`: Set the migration rate from population _j_ to population _i_ to _M_ (looking forward in time).
 
 ## Population size changes
-* __-N__
-* __-n__
-* __-G__
-* __-g__
+* `-n i n`: Set the present day size of population _i_ to _n*N0_.
+* `-G α`: Set the growth rate of all populations to _α_.
+* `-g i α`: Set the growth rate of population _i_ to _α_.
 
 ## Summary Statistics
 * __-t__ `θ`: Set the mutation rate to `θ`, which equals 4*N0*u, we u is the neutral mutation rate per locus. If this options is given, scrm generates the segregating sites output.
