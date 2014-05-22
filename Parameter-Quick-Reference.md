@@ -1,6 +1,17 @@
-# General Syntax
-scrm's syntax is similar to the one introduced by Hudson's famous `ms`:
+# ms Compatibiliy
+scrm is uses a syntax compatible with the popular program [ms][1]. The are however, a few differences to ms: 
+* scrm does not include gene conversions (`-c` in ms),
+* the option `-L` produces a slightly different output and 
+* it additionally implements the flags 
+    * `-l` (approximation), 
+    * `-sr` (changing recombination rate), 
+    * `-st` (changing mutation rate),
+    * `-eI` (sampling at past time points) and
+    * `-oSFS` (prints a site frequency spectrum). 
+    
+For all other options, you can also refer to [ms' manual][2] to get a detailed description of what the commands are doing.
 
+# General Syntax
     scrm <n_samp> <rep> [...]
 
 where `n_samp` is the total number of samples taken (in all populations and at all times). `rep` is the number of independent loci/chromosomes to generate.
@@ -47,7 +58,14 @@ The command this section all have a time _t_ as first parameter. Changes made by
 * `-eg <t> <i> <α>`: Set the exponential growth rate of population _i_ to _α_ at time _t_.
 * `-eG <t> <α>`: Set the exponential growth rate of all populations to _α_ at time _t_.
 
-# Time specific parameters
+## Population Splits & Merges
+* `-es <t> <i> <p>`: Population admixture, replaces a fraction of _1-p_ of population _i_ with individuals a from population _npop + 1_ which is ignored afterwards (forward in time). Technically (and looking backwards in time), a new population _n+1_ with size _N0_ is created. Migration (to & from) and growth rates for this population are initially 0. Each lines in population _i_ is moved to the new population.
+* `-ej <t> <i> <j>`: Adds a specialization event in population _i_ that creates population _j_ (forwards in time). Technically (and looking backwards in time), it merges population _j_ into population _i_ at time _t_. Migration rates into population _j_ are set to 0 for the time further back into the past.
+ 
+# Sequence specific parameters
 The following commands change the model parameters from at a sequence position $s$.
 * `-sr <s> <R>`: Set the recombination rate to _R_ starting at position $s$.
 * `-st <s> <θ>`: Set the mutation rate to `θ` starting at position $s$. 
+
+[1]: http://home.uchicago.edu/~rhudson1/source/mksamples.html
+[2]: https://webshare.uchicago.edu/users/rhudson1/Public/ms.folder/msdoc.pdf?ticket=t_DunQ7c99
