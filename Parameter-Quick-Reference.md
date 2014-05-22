@@ -17,7 +17,7 @@ The command line options for scrm look like
 
     scrm <nsamp> <rep> [...]
 
-where _nsamp_ is the total number of samples taken (in all populations and at all times), _rep_ is the number of independent loci/chromosomes to generate and the `[...]` is an optional placeholder for an arbitrary number of command flags described on this page.
+where _nsamp_ is the total number of samples taken (in all populations and at all times), _rep_ is the number of independent loci/chromosomes to generate and the `[...]` is an optional placeholder for an arbitrary number of command flags described below.
 
 # Basic Parameters
 
