@@ -42,7 +42,12 @@ The command this section all have a time _t_ as first parameter. Changes made by
 * `-ema <npop> <M11> <M12> ... <M21> ...`: Set the migration matrix (Dimension is _npop x npop_). Diagonals elements are ignored but required.  
 
 ## Population size changes
-* __-eN__
-* __-en__
-* __-eg__
-* __-eG__
+* `-eN <t> <n>`: Set the size of all populations to _n*N0_ at time _t_.
+* `-en <t> <i> <n>`: Set the size of population _i_ to _n*N0_ at time _t_. 
+* `-eg <t> <i> <α>`: Set the exponential growth rate of population _i_ to _α_ at time _t_.
+* `-eG <t> <α>`: Set the exponential growth rate of all populations to _α_ at time _t_.
+
+# Time specific parameters
+The following commands change the model parameters from at a sequence position $s$.
+* `-sr <s> <R>`: Set the recombination rate to _R_ starting at position $s$.
+* `-st <s> <θ>`: Set the mutation rate to `θ` starting at position $s$. 
