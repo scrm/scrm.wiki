@@ -5,7 +5,7 @@ scrm's syntax is similar to the one introduced by Hudson's famous `ms`:
 
 where `n_samp` is the total number of samples taken (in all populations and at all times). `rep` is the number of independent loci/chromosomes to generate.
 
-# Parameters
+# Basic Parameters
 
 ## Recombination
 * `-r <R> <L>`: Set the recombination rate to _R = 4*N0*r_ and the length of all loci to L base pairs. _r_ is the recombination rate per locus.
