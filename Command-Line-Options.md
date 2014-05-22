@@ -8,7 +8,7 @@ scrm is uses a syntax compatible with the popular program [ms][1]. The are howev
     * `-sr` (changing recombination rate), 
     * `-st` (changing mutation rate),
     * `-eI` (sampling at past time points) and
-    * `-oSFS` (prints a site frequency spectrum). 
+    * `-oSFS` (generates frequency spectra). 
     
 For all other options, you can also refer to [ms' manual][2] to get a detailed description of what the commands are doing. scrm should happily execute any ms command does not contain `-c` (even though you might want to add approximation). 
 
