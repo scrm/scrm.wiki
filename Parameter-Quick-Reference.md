@@ -8,13 +8,14 @@ where `n_samp` is the total number of samples taken (in all populations and at a
 # Parameters
 
 ## Recombination
-* __-r `R` `L`__: Set recombination rate to R = 4*N0*r and the length of all loci to L base pairs. r is the recombination rate per locus.
-* __-l `l`__: Use approximation rather than simulating the exact ARG. Within a sliding window of length `l` base pairs all linkage information is considered when building the genealogy. To positions outside of this window, some linkage  is ignored. Setting l=0 produces the SMC' and l=-1 or l>L deactivates approximation. 
+* `-r <R> <L>`: Set the recombination rate to _R = 4*N0*r_ and the length of all loci to L base pairs. _r_ is the recombination rate per locus.
+* `-l <l>`: Use approximation rather than simulating the exact ARG. Within a sliding window of length _l_ base pairs all linkage information is considered when building the genealogy. To positions outside of this window, some linkage  is ignored. Setting _l=0_ produces the SMC' and _l=-1_ or _l>L_ deactivates the approximation. 
 
 ## Population structure & migration
-* __-I__ `pop_number` `s1` ... `sn` [ `M` ]:
-* __-M__
-* __-m__
+In all commands, migrations rates _M = 4*N0*m_, where _m_ is the fraction of a population that is replaced with migrants from other populations each generation (looking forwards in time).
+* `-I__ <npop> <s1> ... <sn> [<M>]`: Use an island model with _npop_ populations, where _s1_ to _sn_ individuals are sampled from population 1 to n, respectively. Optionally assume a symmetric migration rate of _M_.
+* `-M <M>`: Assume a symmetric migration rate of _M/(npop-1)_. 
+* `-m i j <M>`: Set the migration rate from population _j_ to population _i_ to _M_ (looking forward in time).
 
 ## Population size changes
 * __-N__
