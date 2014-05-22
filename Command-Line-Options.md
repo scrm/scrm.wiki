@@ -44,7 +44,7 @@ In all commands, migrations rates _M = 4*N0*m_, where _m_ is the fraction of a p
 * `-L`: Output the TMRCA and the local tree length for each segment (behaves different to ms).
 * `-oSFS`: Outputs the the site frequency spectrum. Requires that the mutation rate θ is given with the '-t' option.
 
-## Other
+## Reproducibility
 * `-seed <SEED> [<SEED2> <SEED3>]`: Specifies a seed for the simulation. You can input up to three non-negative numbers. If no seed is given, scrm randomly samples one using entropy provided by the operating system. To reproduce a previous simulation, use the single number in the second line of the output.
 
 # Time specific parameters
