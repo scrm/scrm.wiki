@@ -1,4 +1,4 @@
-# ms Compatibiliy
+# ms Compatibility
 scrm is uses a syntax compatible with the popular program [ms][1]. The are however, a few differences to ms: 
 * scrm does not include gene conversions (`-c` in ms),
 * the option `-L` produces a slightly different output and 
@@ -12,9 +12,11 @@ scrm is uses a syntax compatible with the popular program [ms][1]. The are howev
 For all other options, you can also refer to [ms' manual][2] to get a detailed description of what the commands are doing.
 
 # General Syntax
-    scrm <n_samp> <rep> [...]
+The command line options for scrm look like
 
-where `n_samp` is the total number of samples taken (in all populations and at all times). `rep` is the number of independent loci/chromosomes to generate.
+    scrm <nsamp> <rep> [...]
+
+where _nsamp_ is the total number of samples taken (in all populations and at all times), _rep_ is the number of independent loci/chromosomes to generate and the `[...]` is an optional placeholder for an arbitrary number of command flags described on this page.
 
 # Basic Parameters
 
@@ -63,9 +65,9 @@ The command this section all have a time _t_ as first parameter. Changes made by
 * `-ej <t> <i> <j>`: Adds a specialization event in population _i_ that creates population _j_ (forwards in time). Technically (and looking backwards in time), it merges population _j_ into population _i_ at time _t_. Migration rates into population _j_ are set to 0 for the time further back into the past.
  
 # Sequence specific parameters
-The following commands change the model parameters from at a sequence position $s$.
-* `-sr <s> <R>`: Set the recombination rate to _R_ starting at position $s$.
-* `-st <s> <θ>`: Set the mutation rate to `θ` starting at position $s$. 
+The following commands change the model parameters from at a sequence position _s_.
+* `-sr <s> <R>`: Set the recombination rate to _R_ starting at position _s_.
+* `-st <s> <θ>`: Set the mutation rate to `θ` starting at position _s_. 
 
 [1]: http://home.uchicago.edu/~rhudson1/source/mksamples.html
 [2]: https://webshare.uchicago.edu/users/rhudson1/Public/ms.folder/msdoc.pdf?ticket=t_DunQ7c99
