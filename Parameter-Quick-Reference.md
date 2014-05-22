@@ -15,27 +15,31 @@ where `n_samp` is the total number of samples taken (in all populations and at a
 In all commands, migrations rates _M = 4*N0*m_, where _m_ is the fraction of a population that is replaced with migrants from other populations each generation (looking forwards in time).
 * `-I <npop> <s1> ... <sn> [<M>]`: Use an island model with _npop_ populations, where _s1_ to _sn_ individuals are sampled from population 1 to n, respectively. Optionally assume a symmetric migration rate of _M_.
 * `-M <M>`: Assume a symmetric migration rate of _M/(npop-1)_. 
-* `-m i j <M>`: Set the migration rate from population _j_ to population _i_ to _M_ (looking forward in time).
+* `-m <i> <j> <M>`: Set the migration rate from population _j_ to population _i_ to _M_ (looking forward in time).
+* `-ma <M11> <M21> ... <M21> ...`: Set the migration matrix (Dimension is _npop x npop_). Diagonals elements are ignored but required.  
 
 ## Population size changes
-* `-n i n`: Set the present day size of population _i_ to _n*N0_.
-* `-G α`: Set the growth rate of all populations to _α_.
-* `-g i α`: Set the growth rate of population _i_ to _α_.
+* `-n <i> <n>`: Set the present day size of population _i_ to _n*N0_.
+* `-G <α>`: Set the exponential growth rate of all populations to _α_.
+* `-g <i> <α>`: Set the exponential growth rate of population _i_ to _α_.
 
 ## Summary Statistics
-* __-t__ `θ`: Set the mutation rate to `θ`, which equals 4*N0*u, we u is the neutral mutation rate per locus. If this options is given, scrm generates the segregating sites output.
-* __-T__: Output the local genealogies in newick format.
-* __-L__: Output the TMRCA and the local tree length for each segment (behaves different to ms).
-* __-oSFS__: Outputs the the site frequency spectrum. Requires that the mutation rate θ is given with the '-t' option.
+* `-t <θ>`: Set the mutation rate to `θ`, which equals 4*N0*u, we u is the neutral mutation rate per locus. If this options is given, scrm generates the segregating sites output.
+* `-T`: Output the local genealogies in newick format.
+* `-L`: Output the TMRCA and the local tree length for each segment (behaves different to ms).
+* `-oSFS`: Outputs the the site frequency spectrum. Requires that the mutation rate θ is given with the '-t' option.
 
 ## Other
-* __-seed__ \<SEED\>: Specify a seed for the simulation. Integer Number.
+* `-seed <SEED>`: Specify a seed for the simulation. Integer Number.
 
 # Time specific parameters
+The command this section all have a time _t_ as first parameter. Changes made by the commands affect the time from _t_ further back into the past. All times in units of _4*N0_ generations.
+
 ## Population structure & migration
-* __-eI__ \<time\> \<s1\> ... \<sn\>
-* __-eM__
-* __-em__
+* `-eI <t> <s1> ... <sn>`: Sample _s1_ to _sn_ individuals are from population _1_ to _n_, respectively, at time _t_. 
+* `-eM <t> <M>`: Assume a symmetric migration rate of _M/(npop-1)_ at time _t_.
+* `-em <t> <i> <j> <M>`: Set the migration rate from population _j_ to population _i_ to _M_ (looking forward in time) at time _t_.
+* `-ema <npop> <M11> <M12> ... <M21> ...: Set the migration matrix (Dimension is _npop x npop_). Diagonals elements are ignored but required.  
 
 ## Population size changes
 * __-eN__
