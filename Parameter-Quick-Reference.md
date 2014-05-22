@@ -23,14 +23,13 @@ where `n_samp` is the total number of samples taken (in all populations and at a
 * __-g__
 
 ## Summary Statistics
-* __-t__
+* __-t__ `theta`: Set the mutation rate to `theta`, which equals $4N_0u$.
 * __-T__
 * __-L__
 * __-oJSFS__
 
 ## Other
-* __-seed__ \<SEED\>: Use a specific seed for the simulation. Integer Number
-between 1 and 2^32. The used seed is displayed in the second line of the simulation output.
+* __-seed__ \<SEED\>: Specify a seed for the simulation. Integer Number.
 
 # Time specific parameters
 ## Population structure & migration
