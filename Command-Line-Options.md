@@ -2,10 +2,11 @@
 
 ## ms Compatibility
 scrm is uses a syntax compatible with the popular program [ms][1]. The are however, a few differences to ms: 
+
 * scrm can not simulate 
     * gene conversions (`-c` in ms) and
     * a fix number of segregating sites (`-s`),
-* the option `-L` produces a slightly different output,
+* the option `-L` produces a slightly different output and
 * it additionally implements the flags 
     * `-l` (approximation), 
     * `-sr` (changing recombination rate), 
