@@ -4,7 +4,6 @@ scrm is uses a syntax compatible with the popular program [ms][1]. The are howev
     * gene conversions (`-c` in ms) and
     * a fix number of segregating sites (`-s`),
 * the option `-L` produces a slightly different output,
-* `-seed` should be used with only one argument (it uses the sum if it gets 3) and 
 * it additionally implements the flags 
     * `-l` (approximation), 
     * `-sr` (changing recombination rate), 
@@ -46,7 +45,7 @@ In all commands, migrations rates _M = 4*N0*m_, where _m_ is the fraction of a p
 * `-oSFS`: Outputs the the site frequency spectrum. Requires that the mutation rate θ is given with the '-t' option.
 
 ## Other
-* `-seed <SEED>`: Specify a seed for the simulation. Integer Number.
+* `-seed <SEED> [<SEED2> <SEED3>]`: Specifies a seed for the simulation. You can input up to three positive numbers. If no seed is given, scrm randomly samples one using entropy provided by the operating system. 
 
 # Time specific parameters
 The command this section all have a time _t_ as first parameter. Changes made by the commands affect the time from _t_ further back into the past. All times in units of _4*N0_ generations.
