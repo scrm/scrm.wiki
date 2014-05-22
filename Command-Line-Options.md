@@ -1,8 +1,10 @@
 # ms Compatibility
 scrm is uses a syntax compatible with the popular program [ms][1]. The are however, a few differences to ms: 
-* scrm does not include gene conversions (`-c` in ms),
+* scrm can not simulate 
+    * gene conversions (`-c` in ms) and
+    * a fix number of segregating sites (`-s`),
 * the option `-L` produces a slightly different output,
-* `-seed` takes only a single argument and 
+* `-seed` should be used with only one argument (it uses the sum if it gets 3) and 
 * it additionally implements the flags 
     * `-l` (approximation), 
     * `-sr` (changing recombination rate), 
@@ -10,7 +12,7 @@ scrm is uses a syntax compatible with the popular program [ms][1]. The are howev
     * `-eI` (sampling at past time points) and
     * `-oSFS` (generates frequency spectra). 
     
-For all other options, you can also refer to [ms' manual][2] to get a detailed description of what the commands are doing. scrm should happily execute any ms command does not contain `-c` (even though you might want to add approximation). 
+For all other options, you can also refer to [ms' manual][2] to get a detailed description of what the commands are doing. scrm should happily execute any ms command does not contain `-c` and `-s` (even though you might want to add approximation). 
 
 # General Syntax
 The command line options for scrm look like
