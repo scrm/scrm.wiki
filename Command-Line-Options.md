@@ -38,8 +38,8 @@ In all commands, migrations rates _M = 4*N0*m_, where _m_ is the fraction of a p
 
 ### Population size changes
 * `-n <i> <n>`: Set the present day size of population _i_ to _n*N0_.
-* `-G <α>`: Set the exponential growth rate of all populations to _α_.
-* `-g <i> <α>`: Set the exponential growth rate of population _i_ to _α_.
+* `-G <a>`: Set the exponential growth rate of all populations to _a_.
+* `-g <i> <a>`: Set the exponential growth rate of population _i_ to _a_.
 
 ### Summary Statistics
 * `-t <θ>`: Set the mutation rate to `θ`, which equals 4*N0*u, we u is the neutral mutation rate per locus. If this options is given, scrm generates the segregating sites output.
@@ -62,8 +62,8 @@ The command this section all have a time _t_ as first parameter. Changes made by
 ### Population size changes
 * `-eN <t> <n>`: Set the size of all populations to _n*N0_ at time _t_.
 * `-en <t> <i> <n>`: Set the size of population _i_ to _n*N0_ at time _t_. 
-* `-eg <t> <i> <α>`: Set the exponential growth rate of population _i_ to _α_ at time _t_.
-* `-eG <t> <α>`: Set the exponential growth rate of all populations to _α_ at time _t_.
+* `-eg <t> <i> <a>`: Set the exponential growth rate of population _i_ to _a_ at time _t_.
+* `-eG <t> <a>`: Set the exponential growth rate of all populations to _a_ at time _t_.
 
 ### Population Splits & Merges
 * `-es <t> <i> <p>`: Population admixture, replaces a fraction of _1-p_ of population _i_ with individuals a from population _npop + 1_ which is ignored afterwards (forward in time). Technically (and looking backwards in time), a new population _n+1_ with size _N0_ is created. Migration (to & from) and growth rates for this population are initially 0. Each lines in population _i_ is moved to the new population.
