@@ -72,7 +72,7 @@ The command this section all have a time _t_ as first parameter. Changes made by
 ## Sequence specific parameters
 The following commands change the model parameters from at a sequence position _s_.
 * `-sr <s> <R>`: Set the recombination rate to _R_ starting at position _s_.
-* `-st <s> <θ>`: Set the mutation rate to `θ` starting at position _s_. 
+* `-st <s> <$\theta$>`: Set the mutation rate to $\theta$ starting at position _s_. 
 
 [1]: http://home.uchicago.edu/~rhudson1/source/mksamples.html
 [2]: https://webshare.uchicago.edu/users/rhudson1/Public/ms.folder/msdoc.pdf?ticket=t_DunQ7c99
