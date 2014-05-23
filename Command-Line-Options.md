@@ -42,7 +42,7 @@ In all commands, migrations rates _M = 4*N0*m_, where _m_ is the fraction of a p
 * `-g <i> <a>`: Set the exponential growth rate of population _i_ to _a_.
 
 ### Summary Statistics
-* `-t <θ>`: Set the mutation rate to `θ`, which equals 4*N0*u, we u is the neutral mutation rate per locus. If this options is given, scrm generates the segregating sites output.
+* `-t <$\theta$>`: Set the mutation rate to `$\theta = 4N_0u$`, we _u_ is the neutral mutation rate per locus. If this options is given, scrm generates the segregating sites output.
 * `-T`: Output the local genealogies in newick format.
 * `-L`: Output the TMRCA and the local tree length for each segment (behaves different to ms).
 * `-oSFS`: Outputs the the site frequency spectrum. Requires that the mutation rate θ is given with the '-t' option.
