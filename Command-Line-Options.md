@@ -45,7 +45,7 @@ In all commands, migrations rates _M = 4*N0*m_, where _m_ is the fraction of a p
 * `-t <$\theta$>`: Set the mutation rate to `$\theta = 4N_0u$`, we _u_ is the neutral mutation rate per locus. If this options is given, scrm generates the segregating sites output.
 * `-T`: Output the local genealogies in newick format.
 * `-L`: Output the TMRCA and the local tree length for each segment (behaves different to ms).
-* `-oSFS`: Outputs the the site frequency spectrum. Requires that the mutation rate θ is given with the '-t' option.
+* `-oSFS`: Outputs the the site frequency spectrum. Requires that the mutation rate $\theta$ is given with the '-t' option.
 
 ### Reproducibility
 * `-seed <SEED> [<SEED2> <SEED3>]`: Specifies a seed for the simulation. You can input up to three non-negative numbers. If no seed is given, scrm randomly samples one using entropy provided by the operating system. To reproduce a previous simulation, use the single number in the second line of the output.
