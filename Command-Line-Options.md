@@ -14,7 +14,7 @@ scrm is uses a syntax compatible with the popular program [ms][1]. There are, ho
     * `-eI` (sampling at past time points) and
     * `-oSFS` (generates frequency spectra). 
     
-For all other options, you can also refer to [ms' manual][2] to get a detailed description of what the commands are doing. scrm should happily execute any ms command does not contain `-c` and `-s` (even though you might want to add approximation). 
+For all other options, you can also refer to [ms' manual][2] to get a detailed description of what the commands are doing. scrm should happily execute any ms command that does not contain `-c` and `-s`. Also scrm has somewhat stricter requirements regarding the order of arguments if population admixture (-es) is involved.
 
 ## General Syntax
 The command line options for scrm look like
