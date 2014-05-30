@@ -1,7 +1,7 @@
 # Command Line Options
 
 ## ms Compatibility
-scrm is uses a syntax compatible with the popular program [ms][1]. The are, however, a few differences to ms: 
+scrm is uses a syntax compatible with the popular program [ms][1]. There are, however, a few differences to ms: 
 
 * scrm can not simulate 
     * gene conversions (`-c` in ms) and
