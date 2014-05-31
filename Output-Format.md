@@ -26,7 +26,7 @@ This first two lines are the executed command and the used random seed. These tw
 Next, we have two blocks in the output, each beginning with `\\`. Each block represents the summary statistics for a single locus. Here, we only ask for the segregating sites summary statistic, which tells us that we have 6 SNPs in the first locus, and 2 SNPs in the second one. What follows are the positions of the SNPs on the chromosome (where 0 to 1 mark the ends of the chromosome) and a matrix that tells use if a SNP (row) is present (1) or absent (0) in each of the four individuals (columns).
 
 ## Trees
-The options -T prints the local trees in Newick format:
+The options `-T` prints the local trees in Newick format:
 
     scrm 4 1 -T
     3950440499
@@ -57,4 +57,18 @@ The `-L` options prints the TMRCA an the length of the total tree for each segme
     time:	1.36679 	3.00516
     time:	2.13995 	4.55148
 
+## Site Frequency Spectrum
+If you use `-oSFS` along with `-t`, a site frequency spectrum for the complete sample is generated:
+
+    scrm 4 1 -t 5 -oSFS
+    2428761806
+
+    //
+    segsites: 2
+    positions: 0.347745 0.780384 
+    00
+    10
+    00
+    11
+    SFS: 1 1 0 
 
