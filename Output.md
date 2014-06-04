@@ -1,3 +1,4 @@
+
 # Output Format
 
 As the command line arguments, scrm's output is build to mimic the one of ms. Here is an example.
