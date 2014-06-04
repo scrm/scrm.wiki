@@ -1,8 +1,6 @@
 Welcome to the scrm wiki!
 
-Take a look at:
+We have
 * [installation instructions](./Installation),
-* scrms algorithm (comming soon),
-* [scrms command line arguments](./Command-Line-Options),
-* [the structure of scrms output](./Output),
-* examples (comming soon)
+* [a short guide to scrms command line arguments](./Command-Line-Options),
+* [and the structure of scrms output](./Output)
