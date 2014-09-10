@@ -56,7 +56,7 @@ Also you can use `-O` instead of `-T` to use the oriented forest format:
     {"duration":9, "pi":[6,5,6,5,7,7,0], "heights":[0,0,0,0,1524.89,4643.56,34209.5]}
     {"duration":9, "pi":[6,5,6,5,7,7,0], "heights":[0,0,0,0,1524.89,4643.56,36788.3]}
 
-This is a JSON string there duration is again the number of positions for which each tree is valid. Nodes are sorted. The `pi` vector gives the position of each nodes parent (e.g. Node 1 and Node 3 have Node 6 as parent, which itself has the root Node 7 as parent). The `heights` vector gives the height/time for each node.
+This is a JSON string where duration is again the number of positions for which each tree is valid. Nodes are sorted. The `pi` vector gives the position of each nodes parent (e.g. Node 1 and Node 3 have Node 6 as parent, which itself has the root Node 7 as parent). The `heights` vector gives the height/time for each node.
 
 ## TMRCA and tree length
 The `-L` options prints the TMRCA an the length of the total tree for each segment in coalescent time units. 
