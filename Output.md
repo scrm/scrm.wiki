@@ -1,4 +1,3 @@
-
 # Output Format
 
 As the command line arguments, scrm's output is build to mimic the one of ms. Here is an example.
@@ -46,6 +45,18 @@ If used with recombination, a number before each tree indicates the number of se
     [23]((4:0.234725,2:0.234725):1.90523,(3:0.0368455,1:0.0368455):2.10311);
 
 Here, the first tree spans over the first 66 base, the second one over the next 11 and the last is valid for the last 23 bases.
+
+Also you can use `-O` instead of `-T` to use the oriented forest format:
+
+    scrm 4 1 -O -r 1 100
+    4027228708
+
+    //
+    {"duration":82, "pi":[6,5,6,5,7,7,0], "heights":[0,0,0,0,1524.89,4643.56,34209.5]}
+    {"duration":9, "pi":[6,5,6,5,7,7,0], "heights":[0,0,0,0,1524.89,4643.56,34209.5]}
+    {"duration":9, "pi":[6,5,6,5,7,7,0], "heights":[0,0,0,0,1524.89,4643.56,36788.3]}
+
+This is a JSON string there duration is again the number of positions for which each tree is valid. Nodes are sorted. The `pi` vector gives the position of each nodes parent (e.g. Node 1 and Node 3 have Node 6 as parent, which itself has the root Node 7 as parent). The `heights` vector gives the height/time for each node.
 
 ## TMRCA and tree length
 The `-L` options prints the TMRCA an the length of the total tree for each segment in coalescent time units. 
