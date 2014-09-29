@@ -20,4 +20,9 @@ Working example on Arch Linux. You need to install `mingw-w64`.
     CXX=i686-w64-mingw32-g++ CXXFLAGS='-O3' LDFLAGS='-static-libgcc -static -lpthread' ./configure --host=i686-w64-mingw32
     make
 
-should create an 64bit binary that works on windows.
+should create an 64bit binary that works on windows. A 32bit binary can be created using
+
+    CXX=i686-w64-mingw32-g++ CXXFLAGS='-O3 -m32' LDFLAGS='-static-libgcc -static -lpthread' ./configure --host=i686-w64-mingw32
+    make
+
+Warning: Due to a bug/missing implementation in gcc, the automatic seeding does not work with cross-compiled binaries. You need to manually specify a seed on every run.
