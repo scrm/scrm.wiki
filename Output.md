@@ -48,15 +48,14 @@ Here, the first tree spans over the first 66 base, the second one over the next 
 
 Also you can use `-O` instead of `-T` to use the oriented forest format:
 
-    scrm 4 1 -O -r 1 100
-    4027228708
+    scrm 4 1 -O -r 1 100 -seed 16
+    16
 
     //
-    {"duration":82, "pi":[6,5,6,5,7,7,0], "heights":[0,0,0,0,1524.89,4643.56,34209.5]}
-    {"duration":9, "pi":[6,5,6,5,7,7,0], "heights":[0,0,0,0,1524.89,4643.56,34209.5]}
-    {"duration":9, "pi":[6,5,6,5,7,7,0], "heights":[0,0,0,0,1524.89,4643.56,36788.3]}
+    {"length":70, "parents":[5,6,7,5,6,7,0], "node_times":[0,0,0,0,0.328647,0.559424,0.88458]}
+    {"length":30, "parents":[5,7,5,6,6,7,0], "node_times":[0,0,0,0,0.0700593,0.328647,0.559424]}
 
-This is a JSON string where duration is again the number of positions for which each tree is valid. Nodes are sorted. The `pi` vector gives the position of each nodes parent (e.g. Node 1 and Node 3 have Node 6 as parent, which itself has the root Node 7 as parent). The `heights` vector gives the height/time for each node.
+Here each local tree is encoded in a JSON-String where `length` is again the number of positions for which each tree is valid. Nodes are sorted. The `parents` vector gives the index of each nodes parent (e.g. in the first tree, node 1 and node 4 have node 6 as parent, which itself has the root node 7 as parent). The `node_times` vector gives the time for each node.
 
 ## TMRCA and tree length
 The `-L` options prints the TMRCA an the length of the total tree for each segment in coalescent time units. 
