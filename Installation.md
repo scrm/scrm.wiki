@@ -11,7 +11,7 @@ This will generate a binary called `scrm`. If you want to do a system wide insta
 
     make install
 
-with superuser privileges. scrm is tested against `gcc 4.6.3` and `clang 3.4`, and should also work with newer versions of both compilers.
+with superuser privileges. scrm is tested against `gcc 4.8` and `clang 3.4`, and should also work with newer versions of both compilers.
 
 ## Cross-Compile for Windows
 
