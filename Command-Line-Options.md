@@ -49,11 +49,15 @@ In all commands, migrations rates _M = 4*N0*m_, where _m_ is the fraction of a p
 * `-O`: Print the local genealogies in the `oriented forest` format as described in [Kelleher _et al._ (2014)](http://dx.doi.org/10.1016/j.tpb.2014.05.001) [since v1.2].
 * `-L`: Print the TMRCA and the local tree length for each segment (behaves different to ms).
 * `-oSFS`: Print the site frequency spectrum. Requires that the mutation rate $\theta$ is given with the '-t' option.
-* `-SC [ms|rel|abs]`: Scaling of sequence positions. Either relative to the locus length between 0 and 1 (`rel`), absolute in base pairs (`abs`) or `ms`'s scaling (default) where the positions in the _segregating sites_ output are relative, and the positions in the trees output are absolute (`ms`)[since v1.3]. 
+* `-SC [ms|rel|abs]`: Scaling of sequence positions. Either relative to the locus length between 0 and 1 (`rel`), absolute in base pairs (`abs`) or `ms`'s scaling (default) where the positions in the _segregating sites_ output are relative, and the positions in the trees output are absolute (`ms`) [since v1.3.0]. 
 
-### Reproducibility
+### Other options
 
 * `-seed <SEED> [<SEED2> <SEED3>]`: Specifies a seed for the simulation. You can input up to three non-negative numbers. If no seed is given, scrm randomly samples one using entropy provided by the operating system. To reproduce a previous simulation, use the single number in the second line of the output.
+* `-p <digits>`: Sets the number of significant digits used in the output [since v1.4.0].
+* `-h`, `--help`: Prints a help text.
+* `-v`, `--version`: Prints version information.
+
 
 ## Time specific parameters
 The command this section all have a time _t_ as first parameter. Changes made by the commands affect the time from _t_ further back into the past. All times in units of _4*N0_ generations.
@@ -83,6 +87,7 @@ The following commands change the model parameters from at a sequence position _
 
 * `-sr <s> <R>`: Set the recombination rate to _R_ starting at position _s_.
 * `-st <s> <$\theta$>`: Set the mutation rate to $\theta$ starting at position _s_. 
+
 
 [1]: http://home.uchicago.edu/~rhudson1/source/mksamples.html
 [2]: https://webshare.uchicago.edu/users/rhudson1/Public/ms.folder/msdoc.pdf?ticket=t_DunQ7c99
