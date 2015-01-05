@@ -13,6 +13,13 @@ This will generate a binary called `scrm`. If you want to do a system wide insta
 
 with superuser privileges. scrm is tested against `gcc 4.8` and `clang 3.4`, and should also work with newer versions of both compilers.
 
+If you wish to maximize the performance of `scrm`, we recommend to use `gcc 4.9` with compilation options `-O3 -march=native`, i.e. use 
+
+    CXX='g++' CXXFLAGS='-O3 -march=native' ./configure
+
+instead of the `configure` command above. Be aware that the resulting binary will only work on the computer it was compiled on.
+
+
 ## Cross-Compile for Windows
 
 Working example on Arch Linux. You need to install `mingw-w64`.
