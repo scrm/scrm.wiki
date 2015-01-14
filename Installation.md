@@ -1,8 +1,11 @@
 # Installation
 
-## Compile on UNIX compatible systems
+## Prebuild Binaries
 
-Once you have downloaded and extracted the tar archive, you can install it on UNIX compatible systems using the usual
+We offer prebuild binaries for Windows and Packages for a variety of Linux distributions. See the [Download section](https://scrm.github.io) for details.
+
+## Compilation
+To compile _scrm_ from its sources, first download and extract the tar archive. You can install it on UNIX compatible systems using the usual
 
     ./configure
     make
@@ -11,7 +14,7 @@ This will generate a binary called `scrm`. If you want to do a system wide insta
 
     make install
 
-with superuser privileges. scrm is tested against `gcc 4.8` and `clang 3.4`, and should also work with newer versions of both compilers.
+with superuser privileges. scrm is tested against `gcc 4.8` and `clang 3.4`, and should also work with newer versions of both compilers. It has no other dependency requirements. 
 
 If you wish to maximize the performance of `scrm`, we recommend to use `gcc 4.9` with compilation options `-O3 -march=native`, i.e. use 
 
@@ -20,8 +23,7 @@ If you wish to maximize the performance of `scrm`, we recommend to use `gcc 4.9`
 instead of the `configure` command above. Be aware that the resulting binary may not on computers different from the one it was compiled on.
 
 
-## Cross-Compile for Windows
-
+## Cross-Compilation for Windows
 Working example on Arch Linux. You need to install `mingw-w64`.
 
     CXX=i686-w64-mingw32-g++ CXXFLAGS='-O3' LDFLAGS='-static-libgcc -static -lpthread' ./configure --host=i686-w64-mingw32
