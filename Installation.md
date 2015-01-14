@@ -17,7 +17,7 @@ If you wish to maximize the performance of `scrm`, we recommend to use `gcc 4.9`
 
     CXX='g++' CXXFLAGS='-O3 -march=native' ./configure
 
-instead of the `configure` command above. Be aware that the resulting binary will only work on the computer it was compiled on.
+instead of the `configure` command above. Be aware that the resulting binary may not on computers different from the one it was compiled on.
 
 
 ## Cross-Compile for Windows
