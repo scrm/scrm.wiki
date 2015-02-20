@@ -20,7 +20,7 @@ The arguments for calling _scrm_ are
 
     scrm <nsamp> <nrep> [...]
 
-where _nsamp_ is the total number of haplotypes (in all populations and at all times) and _nrep_ is the number of independent loci in the sample. The `[...]` is an optional placeholder for an arbitrary number of command line flags described below.
+where _nsamp_ is the total number of sampled haplotypes (in all populations and at all times) and _nrep_ is the number of independent loci simulated. The `[...]` is an optional placeholder for an arbitrary number of command line flags described below.
 
 ## Basic Parameters
 
