@@ -10,17 +10,17 @@ scrm is uses a syntax compatible with the popular program [ms][1]. There are, ho
     * `-l` (approximation), 
     * `-sr` (changing recombination rate), 
     * `-st` (changing mutation rate),
-    * `-eI` (sampling at past time points) and
+    * `-eI` (sampling haplotypes at multiple time points) and
     * `-oSFS` (generates frequency spectra). 
     
 For all other options, you can also refer to [ms' manual][2] to get a detailed description of what the commands are doing. scrm should happily execute any ms command that does not contain `-c` and `-s`. Also scrm has somewhat stricter requirements regarding the order of arguments if population admixture (`-es`) is involved.
 
 ## General Syntax
-The command line options for scrm look like
+The arguments for calling _scrm_ are
 
-    scrm <nsamp> <rep> [...]
+    scrm <nsamp> <nrep> [...]
 
-where _nsamp_ is the total number of samples taken (in all populations and at all times), _rep_ is the number of independent loci/chromosomes to generate and the `[...]` is an optional placeholder for an arbitrary number of command flags described below.
+where _nsamp_ is the total number of haplotypes (in all populations and at all times) and _nrep_ is the number of independent loci in the sample. The `[...]` is an optional placeholder for an arbitrary number of command line flags described below.
 
 ## Basic Parameters
 
@@ -32,7 +32,7 @@ where _nsamp_ is the total number of samples taken (in all populations and at al
 ### Population structure & migration
 In all commands, migrations rates _M = 4*N0*m_, where _m_ is the fraction of a population that is replaced with migrants from other populations each generation (looking forwards in time).
 
-* `-I <npop> <s1> ... <sn> [<M>]`: Use an island model with _npop_ populations, where _s1_ to _sn_ individuals are sampled from population 1 to n, respectively. Optionally assume a symmetric migration rate of _M_.
+* `-I <npop> <s1> ... <sn> [<M>]`: Use an island model with _npop_ populations, where _s1_ to _sn_ haplotypes are sampled from population 1 to n, respectively. Optionally assume a symmetric migration rate of _M_.
 * `-M <M>`: Assume a symmetric migration rate of _M/(npop-1)_. 
 * `-m <i> <j> <M>`: Set the migration rate from population _j_ to population _i_ to _M_ (looking forward in time) [since v1.3.1].
 * `-ma <M11> <M21> ... <M21> ...`: Set the migration matrix (Dimension is _npop x npop_). Diagonals elements are ignored but required.  
@@ -53,7 +53,7 @@ In all commands, migrations rates _M = 4*N0*m_, where _m_ is the fraction of a p
 
 ### Other options
 
-* `-seed <SEED> [<SEED2> <SEED3>]`: Specifies a seed for the simulation. You can input up to three non-negative numbers. If no seed is given, scrm randomly samples one using entropy provided by the operating system. To reproduce a previous simulation, use the single number in the second line of the output.
+* `-seed <SEED> [<SEED2> <SEED3>]`: Specifies a seed for the simulation. You can input up to three non-negative numbers. If no seed is given, scrm generates one using entropy provided by the operating system. To reproduce a previous simulation, use the single number in the second line of the output.
 * `-p <digits>`: Sets the number of significant digits used in the output [since v1.4.0].
 * `-h`, `--help`: Prints a help text.
 * `-v`, `--version`: Prints version information.
@@ -64,7 +64,7 @@ The command this section all have a time _t_ as first parameter. Changes made by
 
 ### Population structure & migration
 
-* `-eI <t> <s1> ... <sn>`: Sample _s1_ to _sn_ individuals are from population _1_ to _n_, respectively, at time _t_. 
+* `-eI <t> <s1> ... <sn>`: Sample _s1_ to _sn_ haplotypes are from population _1_ to _n_, respectively, at time _t_. 
 * `-eM <t> <M>`: Assume a symmetric migration rate of _M/(npop-1)_ at time _t_.
 * `-em <t> <i> <j> <M>`: Set the migration rate from population _j_ to population _i_ to _M_ (looking forward in time) at time _t_  [since v1.3.1].
 * `-ema <npop> <M11> <M12> ... <M21> ...`: Set the migration matrix (Dimension is _npop x npop_). Diagonals elements are ignored but required.  
