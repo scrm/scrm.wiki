@@ -18,9 +18,9 @@ For all other options, you can also refer to [ms' manual][2] to get a detailed d
 ## General Syntax
 The arguments for calling _scrm_ are
 
-    scrm <nsamp> <nrep> [...]
+    scrm <nhap> <nrep> [...]
 
-where _nsamp_ is the total number of sampled haplotypes (in all populations and at all times) and _nrep_ is the number of independent loci simulated. The `[...]` is an optional placeholder for an arbitrary number of command line flags described below.
+where _nhap_ is the total number of haplotypes (in all populations and at all times) that are simulated at each locus, and _nrep_ is the number of independent loci that will be produced. The `[...]` is an optional placeholder for an arbitrary number of command line flags described below.
 
 ## Basic Parameters
 
