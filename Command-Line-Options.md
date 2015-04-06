@@ -87,7 +87,7 @@ The command this section all have a time _t_ as first parameter. Changes made by
 
 * `-es <t> <i> <p>`: Population admixture. Replaces a fraction of _1-p_ of population _i_ with haplotypes from a population _npop + 1_. Technically (and looking backwards in time), a new population _n+1_ with size _N0_ is created at time _t_. Migration (to & from) and growth rates for this population are initially 0. Each lines in population _i_ is moved to the new population with probability _1-p_. Please sort multiple `-es` arguments by their time to avoid confusion about the numbering of populations. Please give the arguments that affect the whole population (`-M`, `-N`, `-G` & `-ma`) before giving the first `-es`. Also, their timed equivalent's (`-eM`, `-eN`, `-eG`, `-eI` & `-ema`) position on the command line events must also be sorted by time, at least relative to the `-es` argument. 
 `scrm` throws an error if any of these conditions is not met. In doubt, just sort all command line arguments by their time.
-* `-ej <t> <i> <j>`: Adds a specialization event in population _i_ that creates population _j_ (forwards in time). Technically (and looking backwards in time), it merges population _j_ into population _i_ at time _t_. Migration rates into population _j_ are set to 0 for the time further back into the past.
+* `-ej <t> <j> <i>`: Adds a specialization event in population _i_ that creates population _j_ (forwards in time). Technically (and looking backwards in time), it moves all lines from population _j_ into population _i_ at time _t_. Migration rates into population _j_ are set to 0 for the time further back into the past.
  
 ## Sequence specific parameters
 The following commands change the model parameters from at a sequence position _s_.
