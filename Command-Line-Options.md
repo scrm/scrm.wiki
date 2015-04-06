@@ -53,7 +53,14 @@ In all commands, migrations rates _M = 4*N0*m_, where _m_ is the fraction of a p
 
 ### Other options
 
-* `-seed <SEED> [<SEED2> <SEED3>]`: Specifies a seed for the simulation. You can input up to three non-negative numbers. If no seed is given, scrm generates one using entropy provided by the operating system. To reproduce a previous simulation, use the single number in the second line of the output.
+* `-seed <SEED> [<SEED2> <SEED3>]`: Specifies a seed for the simulation. 
+  You can input up to three non-negative numbers. If no seed is given, 
+  scrm generates one using entropy provided by the operating system.
+  To reproduce a previous simulation, use the single number in the second 
+  line of the output.
+* `-print-model, --print-model`: Prints information about the model defined 
+   by the command line arguments, including calculated population sizes. 
+   Can be useful for debugging or verifying the model [since v1.5.0]. 
 * `-p <digits>`: Sets the number of significant digits used in the output [since v1.4.0].
 * `-h`, `--help`: Prints a help text.
 * `-v`, `--version`: Prints version information.
