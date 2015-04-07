@@ -38,6 +38,11 @@ In all commands, migrations rates _M = 4*N0*m_, where _m_ is the fraction of a p
 * `-ma <M11> <M21> ... <M21> ...`: Set the migration matrix (Dimension is _npop x npop_). Diagonals elements are ignored but required.  
 
 ### Population size changes
+For exponential growth/decline of a population, the parameter _a_ changes the size of a population
+according to the formula _N(s) = N(0)*exp(-a*s)_, where _N(0)_ is the population's size at the time of the command (e.g. _0_ for `-g <a>` and `-G <a>` and _t_ for `-eg <t> <a>` and `-eG <t> <a>`) and _N(s)_ is the size of the population _s_ time units in the past.
+Looking forwards in time, a positive _a_ leads to population growth, while a negative one generates a
+decline in population sizes.
+
 * `-n <i> <n>`: Set the present day size of population _i_ to _n*N0_.
 * `-G <a>`: Set the exponential growth rate of all populations to _a_.
 * `-g <i> <a>`: Set the exponential growth rate of population _i_ to _a_.
