@@ -26,7 +26,7 @@ where _nhap_ is the total number of haplotypes (in all populations and at all ti
 
 ### Recombination
 
-* `-r <R> <L>`: Set the recombination rate to _R = 4*N0*r_ and the length of all loci to L base pairs. _r_ is the recombination rate per locus.
+* `-r <R> <L>`: Set the recombination rate to _R = 4*N0*r_ and the length of all loci to L base pairs. _r_ is the probability of a recombination on the locus per generation.
 * `-l <l>`: Use approximation rather than simulating the exact ARG. Within a sliding window of length _l_ base pairs all linkage information is considered when building the genealogy. To positions outside of this window, some linkage  is ignored. Setting _l=0_ produces the SMC' and _l=-1_ or _l>L_ deactivates the approximation. 
 
 ### Population structure & migration
