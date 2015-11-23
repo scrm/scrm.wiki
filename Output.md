@@ -36,15 +36,29 @@ The options `-T` prints the local trees in Newick format:
 
 If used with recombination, a number before each tree indicates the number of sequences positions for with this tree is valid:
 
-    scrm 4 1 -T -r 1 100
-    1997945978
-    
-    //
-    [66]((3:0.0368455,1:0.0368455):1.40615,(4:0.234725,2:0.234725):1.20828);
-    [11]((4:0.234725,2:0.234725):1.13207,(3:0.0368455,1:0.0368455):1.32995);
-    [23]((4:0.234725,2:0.234725):1.90523,(3:0.0368455,1:0.0368455):2.10311);
+    scrm 4 1 -T -r 1 10 -seed 17
+    17
 
-Here, the first tree spans over the first 66 base, the second one over the next 11 and the last is valid for the last 23 bases.
+    //
+    [1](((4:0.066595,1:0.066595):0.113835,2:0.18043):1.46541,3:1.64584);
+    [2](3:1.37223,((4:0.066595,1:0.066595):0.113835,2:0.18043):1.1918);
+    [1](((4:0.066595,1:0.066595):0.113835,2:0.18043):1.46541,3:1.64584);
+    [6](2:0.296408,((4:0.066595,1:0.066595):0.0297034,3:0.0962985):0.20011);
+
+Here, the first tree spans over the first base, the second one over the next two and so on. Please note that for compatibility with _ms_, the duration values of the trees are given as integer values. Internally, _scrm_ assumes an infinite-sites model for both recombinations and mutations. It is often a good idea -- in particular when mapping mutations to trees -- to use the `-SC rel` option, which makes _scrm_ print the tree durations as factions of the locus length:  
+
+    scrm 4 1 -T -r 1 10 -SC rel -seed 17
+    17
+
+    //
+    [0.0807038](((4:0.066595,1:0.066595):0.113835,2:0.18043):1.46541,3:1.64584);
+    [0.198787](3:1.37223,((4:0.066595,1:0.066595):0.113835,2:0.18043):1.1918);
+    [0.0489976](((4:0.066595,1:0.066595):0.113835,2:0.18043):1.46541,3:1.64584);
+    [0.00554392](2:1.64584,((4:0.066595,1:0.066595):0.0297034,3:0.0962985):1.54954);
+    [0.665967](2:0.296408,((4:0.066595,1:0.066595):0.0297034,3:0.0962985):0.20011);
+
+Please note that this is the same simulation as above, but the fourth tree was removed because it did not span across one 'integer position'.
+
 
 Also you can use `-O` instead of `-T` to use the oriented forest format:
 
