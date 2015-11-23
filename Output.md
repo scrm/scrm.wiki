@@ -1,6 +1,6 @@
 # Output Format
 
-As the command line arguments, scrm's output is build to mimic the one of ms. Here is an example.
+Similar to the command line arguments, _scrm_'s output is build to mimic _ms_. Here is an example:
 
     scrm 4 2 -t 5
     2052984505
@@ -21,7 +21,7 @@ As the command line arguments, scrm's output is build to mimic the one of ms. He
     00
     00
 
-This first two lines are the executed command and the used random seed. These two lines are sufficient to reproduce the simulation. To reproduce this run, call the command with the printed seed: `scrm 4 2 -t 5 -seed 2052984505`.
+This first two lines are the executed command and the used random seed. These two lines are sufficient to reproduce the simulation. To repeat this run, we would need to call `scrm 4 2 -t 5 -seed 2052984505`.
 
 Next, we have two blocks in the output, each beginning with `\\`. Each block represents the summary statistics for a single locus. Here, we only ask for the segregating sites summary statistic, which tells us that we have 6 SNPs in the first locus, and 2 SNPs in the second one. What follows are the positions of the SNPs on the chromosome (where 0 to 1 mark the ends of the chromosome) and a matrix that tells use if a SNP (row) is present (1) or absent (0) in each of the four individuals (columns).
 
