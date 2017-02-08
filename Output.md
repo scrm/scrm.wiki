@@ -69,7 +69,7 @@ Also you can use `-O` instead of `-T` to use the oriented forest format:
     {"length":70, "parents":[5,6,7,5,6,7,0], "node_times":[0,0,0,0,0.328647,0.559424,0.88458]}
     {"length":30, "parents":[5,7,5,6,6,7,0], "node_times":[0,0,0,0,0.0700593,0.328647,0.559424]}
 
-Here each local tree is encoded in a JSON-String where `length` is again the number of positions for which each tree is valid. Nodes are sorted by their height in the tree. The `parents` vector gives the index of each nodes parent (e.g. in the first tree, node 1 and node 4 have node 5 as parent, which itself has the node 6 as parent). The root is the last node and has parent 0. The `node_times` vector states the time for each node.
+Here each local tree is encoded in a JSON-String where `length` is again the number of positions for which each tree is valid. Nodes are represented by a position in the "parents" and "node_times" vectors. The `parents` vector gives the position of each nodes parent (e.g. in the first tree, node 1 and node 4 have node 5 as parent, which itself has the node 6 as parent). The root is the last node and has parent 0. The `node_times` vector states the time for each node.
 
 ## TMRCA and tree length
 The `-L` options prints the TMRCA an the length of the total tree for each segment in coalescent time units. 
