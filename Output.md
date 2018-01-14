@@ -25,6 +25,26 @@ This first two lines are the executed command and the used random seed. These tw
 
 Next, we have two blocks in the output, each beginning with `\\`. Each block represents the summary statistics for a single locus. Here, we only ask for the segregating sites summary statistic, which tells us that we have 6 SNPs in the first locus, and 2 SNPs in the second one. What follows are the positions of the SNPs on the chromosome (where 0 to 1 mark the ends of the chromosome) and a matrix that tells use if a SNP (row) is present (1) or absent (0) in each of the four individuals (columns).
 
+In the output, individual are given in the same order as they are mentioned on the command line. This is important when using multiple populations (-I) and possibly multiple sample times (-eI). For example, if the model specification includes 
+
+```
+-I 3 2 0 2 -eI 1.0 0 2 1 -eI 0.5 1 0 0
+````
+
+individuals will be in the following order:
+
+| Individual | Population | Sample time |
+| ---------- | ---------- | ----------- | 
+| 1          | 1          | 0.0         |
+| 2          | 1          | 0.0         |
+| 3          | 3          | 0.0         |
+| 4          | 3          | 0.0         |
+| 5          | 2          | 1.0         |
+| 6          | 2          | 1.0         |
+| 7          | 3          | 1.0         |
+| 8          | 1          | 0.5         |
+
+
 ## Trees
 The options `-T` prints the local trees in Newick format:
 
