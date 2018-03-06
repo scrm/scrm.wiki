@@ -80,7 +80,7 @@ The command this section all have a time _t_ as first parameter. Changes made by
 * `-eI <t> <s1> ... <sn>`: Sample _s1_ to _sn_ haplotypes are from population _1_ to _n_, respectively, at time _t_. 
 * `-eM <t> <M>`: Assume a symmetric migration rate of _M/(npop-1)_ at time _t_.
 * `-em <t> <i> <j> <M>`: Set the migration rate from population _j_ to population _i_ to _M_ (looking forward in time) at time _t_  [since v1.3.1].
-* `-ema <npop> <M11> <M12> ... <M21> ...`: Set the migration matrix (Dimension is _npop x npop_). Diagonals elements are ignored but required.  
+* `-ema <t> <M11> <M12> ... <M21> ...`: Set the migration matrix at time _t_ (Dimension is _npop x npop_). Diagonals elements are ignored but required (use 'x' or 0). The migration rates apply from time _t_ further back into the past.
 
 ### Population size changes
 
