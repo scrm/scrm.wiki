@@ -36,7 +36,7 @@ In all commands, migrations rates _M = 4*N0*m_, where _m_ is the fraction of a p
 * `-I <npop> <s1> ... <sn> [<M>]`: Use an island model with _npop_ populations, where _s1_ to _sn_ haplotypes are sampled from population 1 to n, respectively. Optionally assume a symmetric migration rate of _M_.
 * `-M <M>`: Assume a symmetric migration rate of _M/(npop-1)_. 
 * `-m <i> <j> <M>`: Set the migration rate from population _j_ to population _i_ to _M_ (looking forward in time) [since v1.3.1].
-* `-ma <M11> <M21> ... <M21> ...`: Set the migration matrix (Dimension is _npop x npop_). Diagonals elements are ignored but required.  
+* `-ma <M11> <M21> ... <M21> ...`: Set the migration matrix (Dimension is _npop x npop_). Diagonals elements are ignored but required (you can use `x` or `0`).  
 
 ### Population size changes
 For exponential growth/decline of a population, the parameter _a_ changes the size of a population
