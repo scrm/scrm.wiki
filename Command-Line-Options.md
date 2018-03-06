@@ -12,6 +12,7 @@ scrm is uses a syntax compatible with the popular program [ms][1]. There are, ho
     * `-st` (changing mutation rate),
     * `-eI` (sampling haplotypes at multiple time points) and
     * `-oSFS` (generates frequency spectra). 
+* We do not support changing the number of populations with `-ema`. Our version of the command is just `-ema <t> <M11> <M12> ...` instead of `-ema <t> <npop> <M11> <M12> ...`.
     
 For all other options, you can also refer to [ms' manual][1] to get a detailed description of what the commands are doing. scrm should happily execute any ms command that does not contain `-c` and `-s`. Also scrm has somewhat stricter requirements regarding the order of arguments if population admixture (`-es`) is involved.
 
