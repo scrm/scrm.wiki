@@ -98,6 +98,8 @@ The command this section all have a time _t_ as first parameter. Changes made by
 Viewed backwards in time, this moves a fraction _1-p_ of the linages in population _i_ to population _j_. This does not change the number of populations, population sizes, growth or migration rates in any way [since v1.5.0].
 * `-ej <t> <j> <i>`: Adds a specialization event in population _i_ that creates population _j_ (forwards in time). Technically (and looking backwards in time), it moves all lines from population _j_ into population _i_ at time _t_. Migration rates into population _j_ are set to 0 for the time further back into the past.
  
+When multiple `es`, `eps` or `ej` arguments are given for the same time _t_, the migrations are executed in the order in which the commands are given. For example if we have `-es 0.08 2 .2 -ej 0.08 3 1`, first 80% of pop 2 move to a newly created pop 3 (viewed backwards in time), then everyone that just moved to pop 3 moves on to pop 1. This is equivalent to `-eps 0.08 2 1 .2`, except that the latter does not create the empty population 3.
+
 ## Sequence specific parameters
 The following commands change the model parameters from at a sequence position _s_.
 You should still set the initial rate with `-r` or `-t`, respectively, and then use
